@@ -1,0 +1,1 @@
+This repository contains the official implementation of Infrared-Visible Image Fusion with Dual Degradation-Aware Priors, which has been accepted by ACM MM 2026. The complete code will be released soon.
